@@ -26,6 +26,7 @@
 - 對話與紀錄：`Xander586/Chat-A2A`
 - 藝廊：`Muze1217`
 - 本工作室：`AXXStudio1217/Studio`
+- 技能備份（私密）：`AXXStudio1217/skills`（`~/.hermes/skills/` 的快照；見 `docs/SKILLS-VAULT.md`）
 
 ## 首批作品（2026-12-18）
 
