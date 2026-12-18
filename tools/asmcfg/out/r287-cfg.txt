@@ -1,4 +1,4 @@
-# r287  [x86-64]
+# r287 x86-64 CFG  [x86-64]
 
 ## blocks (3)
 B0  (8 insns): ja   .pre_hit
