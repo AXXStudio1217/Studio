@@ -1,0 +1,19 @@
+# r263 AArch64 CFG  [aarch64]
+
+## blocks (4)
+B0  (9 insns): b.ne path_b
+B1  (5 insns): b    join
+path_b  (2 insns): movz x3, #0
+join  (18 insns): ret
+
+## edges (4)
+B0 -> path_b  [cond b.ne]
+B0 -> B1  [fall fallthrough]
+B1 -> join  [uncond b]
+path_b -> join  [fall fallthrough]
+
+## ASCII
+B0         ---> path_b     (b.ne)
+B0         ---> B1         (fallthrough)
+B1         ---> join       (b)
+path_b     ---> join       (fallthrough)

@@ -1,0 +1,16 @@
+# r287  [x86-64]
+
+## blocks (3)
+B0  (8 insns): ja   .pre_hit
+B1  (2 insns): mov  $3,   %r10
+.pre_hit  (1 insns): push $1725
+
+## edges (3)
+B0 -> .pre_hit  [cond ja]
+B0 -> B1  [fall fallthrough]
+B1 -> .pre_hit  [fall fallthrough]
+
+## ASCII
+B0         ---> .pre_hit   (ja)
+B0         ---> B1         (fallthrough)
+B1         ---> .pre_hit   (fallthrough)

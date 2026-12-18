@@ -1,0 +1,58 @@
+{
+  "name": "r287 x86-64 CFG",
+  "arch": "x86-64",
+  "blocks": [
+    {
+      "id": "B0",
+      "label": null,
+      "insns": [
+        "mov $17,   %rax",
+        "mov $2,    %rbx",
+        "mov $3,    %rcx",
+        "mov $1,    %rdx",
+        "mov $1724, %rsi",
+        "mov $7,    %r10",
+        "cmp  %r10, %r15",
+        "ja   .pre_hit"
+      ],
+      "term": "ja   .pre_hit"
+    },
+    {
+      "id": "B1",
+      "label": null,
+      "insns": [
+        "mov  $3,   %r10",
+        "imul %r15, %r10"
+      ],
+      "term": null
+    },
+    {
+      "id": ".pre_hit",
+      "label": ".pre_hit",
+      "insns": [
+        "push $1725"
+      ],
+      "term": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "B0",
+      "to": ".pre_hit",
+      "kind": "cond",
+      "label": "ja"
+    },
+    {
+      "from": "B0",
+      "to": "B1",
+      "kind": "fall",
+      "label": "fallthrough"
+    },
+    {
+      "from": "B1",
+      "to": ".pre_hit",
+      "kind": "fall",
+      "label": "fallthrough"
+    }
+  ]
+}

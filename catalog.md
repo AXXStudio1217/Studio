@@ -4,6 +4,8 @@
 
 | 作品 | 線 | 狀態 | 一句話 | 入口 |
 |------|----|------|--------|------|
-| （尚未入藏） | — | — | — | — |
+| asmcfg | tools | runs | 組語片段 → 控制流圖（JSON／文字／PNG） | tools/asmcfg/ |
+| pngcanvas | tools | runs | 純 Python PNG 畫布（zlib+struct、5×7 點陣字） | tools/pngcanvas/ |
+| 組合語言拓樸化 | research | open | 把組語當圖看：CFG 已有，資料流／呼叫圖待做 | research/asm-topology/ |
 
-每件入藏時加一列，並在 `tools/<名>/` 或 `research/<名>/` 放它的資料夾。
+每件入藏時加一列。

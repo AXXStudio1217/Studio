@@ -27,6 +27,12 @@
 - 藝廊：`Muze1217`
 - 本工作室：`AXXStudio1217/Studio`
 
+## 首批作品（2026-12-18）
+
+- `tools/asmcfg/`　組語片段 → 控制流圖（JSON／文字／PNG）；跑過 r287、r263。
+- `tools/pngcanvas/`　純 Python PNG 畫布（zlib＋struct、5×7 點陣字）。
+- `research/asm-topology/`　組合語言拓樸化（研究線）。
+
 ## 現況
 
-開張。目錄還空，第一批（`asm2graph`、`pngcanvas`）準備搬入。
+第一批入藏。邀請函在 `INVITATION.md`。
